@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Log In - TastyTap</title>
+</head>
+
+<body
+	style="margin: 0; padding: 20px; background-color: #0d0e10; color: #ffffff; font-family: Arial, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; box-sizing: border-box;">
+
+	<!-- Card Container -->
+	<main
+		style="background-color: #16181d; width: 100%; max-width: 400px; padding: 32px; border-radius: 16px; border: 1px solid #262930; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); box-sizing: border-box;">
+
+		<!-- Logo & Header -->
+		<div style="text-align: center; margin-bottom: 28px;">
+			<h1 style="margin: 0 0 8px 0; font-size: 32px; font-weight: bold; letter-spacing: -0.5px;">
+				TastyTap<span style="color: #ff3b5c;">.</span>
+			</h1>
+			<p style="margin: 0; color: #9ca3af; font-size: 14px;">Welcome
+				back! Log in to your account</p>
+		</div>
+
+		<!-- Form -->
+		<form action="login" method="POST">
+			<!-- Email Field -->
+			<div style="margin-bottom: 16px;">
+				<label
+					style="display: block; font-size: 13px; font-weight: bold; margin-bottom: 6px; color: #d1d5db; text-transform: uppercase; letter-spacing: 0.5px;">user
+					name</label> <input type="text" name="name" placeholder="suhas123" required
+					style="width: 100%; padding: 12px 14px; background-color: #0d0e10; border: 1px solid #262930; border-radius: 8px; color: #ffffff; font-size: 14px; box-sizing: border-box; outline: none;">
+			</div>
+
+			<!-- Password Field with Forgot Password Link -->
+			<div style="margin-bottom: 16px;">
+				<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+					<label
+						style="font-size: 13px; font-weight: bold; color: #d1d5db; text-transform: uppercase; letter-spacing: 0.5px;">Password</label>
+					<a href="#"
+						style="color: #00e676; font-size: 12px; text-decoration: none; font-weight: bold;">Forgot
+						Password?</a>
+				</div>
+				<input type="password" name="password" placeholder="Enter your password" required
+					style="width: 100%; padding: 12px 14px; background-color: #0d0e10; border: 1px solid #262930; border-radius: 8px; color: #ffffff; font-size: 14px; box-sizing: border-box; outline: none;">
+			</div>
+
+			<!-- Remember Me Checkbox -->
+			<div style="display: flex; align-items: center; margin-bottom: 24px;">
+				<input type="checkbox" id="remember"
+					style="accent-color: #00e676; margin-right: 8px; cursor: pointer; width: 16px; height: 16px;">
+				<label for="remember" style="font-size: 14px; color: #9ca3af; cursor: pointer;">Remember
+					me</label>
+			</div>
+
+			<!-- Submit Button -->
+			<button type="submit"
+				style="width: 100%; padding: 14px; background-color: #00e676; border: none; border-radius: 8px; color: #042111; font-size: 15px; font-weight: bold; cursor: pointer;">
+				Log In</button>
+
+		</form>
+
+		<!-- Footer Link -->
+		<p style="text-align: center; margin-top: 24px; margin-bottom: 0; color: #9ca3af; font-size: 14px;">
+			Don't have an account? <a href="register.html"
+				style="color: #00e676; text-decoration: none; font-weight: bold;">Sign
+				Up</a>
+		</p>
+
+	</main>
+	<script>
+		const params = new URLSearchParams(window.location.search);
+
+		if (params.get("error") === "invalid") {
+			alert("Invalid username or password. Please try again.");
+		}
+	</script>
+
+</body>
+
+</html>

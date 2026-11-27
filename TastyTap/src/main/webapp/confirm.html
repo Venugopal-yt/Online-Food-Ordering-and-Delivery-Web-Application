@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<title>TastyTap - Order Successful</title>
+
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+
+		body {
+			background: #0d0e10;
+			font-family: Arial, sans-serif;
+			color: white;
+			min-height: 100vh;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+
+		.container {
+			width: 90%;
+			max-width: 480px;
+			background: #16181d;
+			border: 1px solid #262930;
+			border-radius: 18px;
+			padding: 40px 30px;
+			text-align: center;
+		}
+
+		/* Success circle */
+		.success-icon {
+			width: 95px;
+			height: 95px;
+			border: 5px solid #22c55e;
+			border-radius: 50%;
+			color: #22c55e;
+			font-size: 55px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			margin: 0 auto 25px;
+			box-shadow: 0 0 20px rgba(34, 197, 94, 0.2);
+		}
+
+		h1 {
+			font-size: 27px;
+			margin-bottom: 12px;
+			color: white;
+		}
+
+		h1 span {
+			color: #22c55e;
+		}
+
+		.message {
+			color: #aaa;
+			font-size: 15px;
+			line-height: 1.7;
+			margin-bottom: 25px;
+		}
+
+		.status {
+			background: #0d0e10;
+			border: 1px solid #262930;
+			padding: 15px;
+			border-radius: 10px;
+			margin-bottom: 25px;
+		}
+
+		.status p {
+			color: #22c55e;
+			font-size: 14px;
+			font-weight: bold;
+		}
+
+		button {
+			background: #ff303b;
+			color: white;
+			padding: 13px 30px;
+			border: none;
+			border-radius: 8px;
+			font-size: 15px;
+			cursor: pointer;
+			transition: 0.3s;
+		}
+
+		button:hover {
+			background: #d91f2a;
+			transform: translateY(-2px);
+		}
+	</style>
+</head>
+
+<body>
+
+	<div class="container">
+
+		<div class="success-icon">✓</div>
+
+		<h1>Order <span>Successful!</span></h1>
+
+		<p class="message">
+			Great choice! Your order has been confirmed.
+			Sit back and relax while we prepare your
+			delicious food.
+		</p>
+
+		<div class="status">
+			<p> Order Placed Successfully</p>
+		</div>
+
+		<button onclick="window.location.href='rest'">
+			Back to Restaurants
+		</button>
+
+	</div>
+
+</body>
+
+</html>
